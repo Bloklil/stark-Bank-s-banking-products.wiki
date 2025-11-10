@@ -1,3 +1,3 @@
 # Welcome to the stark-Bank-s-banking-products wiki!
-![Лого](https://github.com/Bloklil/stark-Bank-s-banking-products/blob/0a16d4186fb52b6e94f29a2c080adf687c16c847/4005a0490b08b43dfee90a610b25158e.jpg)
+![Лого](https://github.com/Bloklil/stark-Bank-s-banking-products/blob/1d0937dc3f7929eab5146a6e1719465587571f10/logo/4005a0490b08b43dfee90a610b25158e.jpg)
 
