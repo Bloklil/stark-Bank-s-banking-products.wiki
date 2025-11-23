@@ -4,5 +4,5 @@
 * [Database](https://github.com/Bloklil/stark-Bank-s-banking-products/wiki/5.-Database) — работа с PostgreSQL и H2
 * [Rule Engine](https://github.com/Bloklil/stark-Bank-s-banking-products/wiki/6.-Rule%E2%80%90Engine) — механизм обработки правил
 * [REST API](url)  — доступные эндпоинты
-* [Rules Format](url) — JSON-правила и RuleCondition
+* [Rules Format](https://github.com/Bloklil/stark-Bank-s-banking-products/wiki/7.-Rules%E2%80%90Format) — JSON-правила и RuleCondition
 * [Developer Guide](url) — как расширять проект
