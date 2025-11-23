@@ -1,6 +1,6 @@
 ### Архитектура Wiki
 Для удобства документация разделена на разделы:
-* [Architecture](url) — общая структура приложения
+* [Architecture](https://github.com/Bloklil/stark-Bank-s-banking-products/wiki) — общая структура приложения
 * [Database](url) — работа с PostgreSQL и H2
 * [Rule Engine](url) — механизм обработки правил
 * [REST API](url)  — доступные эндпоинты
